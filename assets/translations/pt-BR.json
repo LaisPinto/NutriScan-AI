@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "home": "Início",
+    "scanner": "Scanner",
+    "history": "Histórico",
+    "profile": "Perfil"
+  },
+  "common": {
+    "macro_protein_abbr": "P",
+    "macro_carbs_abbr": "C",
+    "macro_fat_abbr": "G"
+  },
+  "dashboard": {
+    "header": {
+      "greeting_morning": "Bom dia",
+      "greeting_afternoon": "Boa tarde",
+      "greeting_evening": "Boa noite",
+      "date_format": "EEEE, d 'de' MMMM"
+    },
+    "ring": {
+      "title": "Meta Diária",
+      "label_goal": "Meta",
+      "label_exceeded": "Excedido",
+      "label_remaining": "Restam",
+      "label_protein": "Proteína",
+      "label_carb": "Carboidrato",
+      "label_fat": "Gordura"
+    },
+    "meals": {
+      "title": "Refeições de Hoje"
+    },
+    "empty": {
+      "title": "Nenhuma refeição hoje",
+      "subtitle": "Use o scanner para identificar\nseus alimentos com IA.",
+      "btn_scan": "Escanear alimento"
+    }
+  },
+  "onboarding": {
+    "splash": {
+      "title": "NutriScan AI",
+      "subtitle": "Nutrição inteligente com IA"
+    },
+    "page": {
+      "error_goal": "Erro ao calcular meta."
+    },
+    "common": {
+      "btn_continue": "Continuar"
+    },
+    "welcome": {
+      "title": "Bem-vindo ao\nNutriScan AI",
+      "subtitle": "Escaneie seus alimentos com IA e\nacompanhe sua nutrição de forma inteligente.",
+      "chip_ai": "IA Avançada",
+      "chip_macros": "Macronutrientes",
+      "chip_goal": "Meta personalizada",
+      "btn_start": "Começar"
+    },
+    "sex": {
+      "title": "Qual é o seu sexo?",
+      "subtitle": "Usamos essa informação para calcular sua taxa metabólica basal.",
+      "male": "Masculino",
+      "female": "Feminino"
+    },
+    "age": {
+      "title": "Quantos anos você tem?",
+      "subtitle": "A idade influencia diretamente no seu metabolismo.",
+      "unit": "anos"
+    },
+    "weight": {
+      "title": "Qual é o seu peso?",
+      "subtitle": "Seu peso atual em quilogramas."
+    },
+    "height": {
+      "title": "Qual é a sua altura?",
+      "subtitle": "Sua altura em centímetros."
+    },
+    "goal": {
+      "title": "Qual é o seu objetivo?",
+      "subtitle": "Personalizamos sua meta calórica com base nisso.",
+      "lose_weight_desc": "Reduzir gordura corporal",
+      "maintain_desc": "Manter o peso atual",
+      "gain_muscle_desc": "Aumentar massa muscular"
+    },
+    "activity": {
+      "title": "Nível de atividade",
+      "subtitle": "Quantas vezes por semana você se exercita?",
+      "btn_calculate": "Calcular minha meta",
+      "sedentary_desc": "Trabalho de escritório, quase sem exercício",
+      "light_desc": "Exercício leve 1–3x por semana",
+      "moderate_desc": "Exercício moderado 3–5x por semana",
+      "active_desc": "Exercício intenso 6–7x por semana",
+      "very_active_desc": "Atleta ou trabalho físico pesado"
+    },
+    "result": {
+      "title": "Sua meta está pronta!",
+      "subtitle": "Com base no seu perfil, sua meta\ndiária de calorias é:",
+      "unit": "kcal / dia",
+      "btn_dashboard": "Ir para o Dashboard"
+    }
+  },
+  "history": {
+    "page": {
+      "title": "Histórico",
+      "filter_7days": "7 dias",
+      "filter_30days": "30 dias",
+      "filter_all": "Tudo",
+      "empty_title": "Nenhum registro encontrado",
+      "empty_subtitle": "Comece a registrar suas refeições\npara ver o histórico aqui.",
+      "btn_scan": "Escanear alimento",
+      "error": "Erro ao carregar histórico.",
+      "btn_retry": "Tentar novamente"
+    },
+    "card": {
+      "today": "Hoje",
+      "yesterday": "Ontem",
+      "meal_count": {
+        "one": "{} refeição",
+        "other": "{} refeições"
+      },
+      "date_format": "EEEE, d 'de' MMM",
+      "of_goal": "de {goal} kcal"
+    }
+  },
+  "profile": {
+    "page": {
+      "title": "Meu Perfil",
+      "section_physical": "Dados Físicos",
+      "label_weight": "Peso",
+      "label_height": "Altura",
+      "label_age": "Idade",
+      "age_value": "{age} anos",
+      "section_goal": "Objetivo & Atividade",
+      "label_activity": "Nível de atividade",
+      "label_goal": "Objetivo",
+      "section_appearance": "Aparência",
+      "label_theme": "Tema",
+      "section_account": "Conta",
+      "btn_redo": "Refazer questionário inicial",
+      "dialog_title": "Refazer questionário?",
+      "dialog_content": "Seus dados de perfil serão atualizados com as novas informações.",
+      "btn_cancel": "Cancelar",
+      "btn_continue": "Continuar",
+      "daily_goal_label": "Meta Calórica Diária",
+      "theme_light": "☀️ Claro",
+      "theme_dark": "🌙 Escuro",
+      "theme_auto": "🔄 Auto",
+      "not_found": "Perfil não encontrado.\nComplete o questionário inicial.",
+      "btn_onboarding": "Ir para o Onboarding"
+    }
+  },
+  "enums": {
+    "sex": {
+      "male": "Masculino",
+      "female": "Feminino"
+    },
+    "activity": {
+      "sedentary": "Sedentário",
+      "light": "Levemente ativo",
+      "moderate": "Moderadamente ativo",
+      "active": "Ativo",
+      "very_active": "Muito ativo"
+    },
+    "goal": {
+      "lose_weight": "Perder peso",
+      "maintain": "Manter peso",
+      "gain_muscle": "Ganhar massa"
+    },
+    "meal_type": {
+      "breakfast": "Café da manhã",
+      "lunch": "Almoço",
+      "dinner": "Jantar",
+      "snack": "Lanche"
+    }
+  },
+  "scanner": {
+    "page": {
+      "title": "Scanner IA",
+      "meal_added_success": "Refeição adicionada com sucesso!",
+      "error_analyzing": "Erro ao analisar imagem."
+    },
+    "idle": {
+      "title": "Escanear Alimento",
+      "subtitle": "Tire uma foto do alimento e nossa IA\nidentificará os nutrientes automaticamente.",
+      "btn_camera": "Usar câmera",
+      "btn_gallery": "Escolher da galeria"
+    },
+    "loading": {
+      "title": "Analisando com IA...",
+      "subtitle": "Identificando alimento e calculando\nos valores nutricionais."
+    },
+    "result": {
+      "badge_identified": "Alimento identificado!",
+      "per_portion": "{grams}g por porção",
+      "label_calories": "Calorias",
+      "label_protein": "Proteína",
+      "label_carbs": "Carbs",
+      "label_fat": "Gordura",
+      "btn_add": "Adicionar à refeição",
+      "btn_rescan": "Escanear novamente"
+    },
+    "add_meal": {
+      "title": "Adicionar à refeição",
+      "meal_type_label": "Tipo de refeição",
+      "portion_label": "Porção",
+      "btn_confirm": "Confirmar — {meal}"
+    }
+  }
+}

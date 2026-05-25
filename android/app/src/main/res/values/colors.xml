@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="widget_surface">#1A1A1A</color>
+    <color name="widget_track">#2A2A2A</color>
+    <color name="widget_text_primary">#FFFFFF</color>
+    <color name="widget_text_secondary">#A98A7D</color>
+    <color name="widget_primary">#FF6B00</color>
+    <color name="widget_carbs">#007AFF</color>
+    <color name="widget_fat">#2ECC71</color>
+</resources>

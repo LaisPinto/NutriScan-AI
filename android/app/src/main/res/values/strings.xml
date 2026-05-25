@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NutriScan AI</string>
+    <string name="widget_scan_food_label">NutriScan – Escanear</string>
+    <string name="widget_description">Atalho para escanear alimentos com a câmera de IA.</string>
+    <string name="widget_small_label">NutriScan – Anel de Calorias</string>
+    <string name="widget_small_description">Resumo de calorias e macros do dia.</string>
+    <string name="widget_dashboard_label">NutriScan – Painel Diário</string>
+    <string name="widget_dashboard_description">Painel completo com calorias e macros do dia.</string>
+</resources>

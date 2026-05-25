@@ -1,0 +1,86 @@
+name: nutri_scan_ai
+description: "NutriScan AI — rastreamento de calorias inteligente com IA."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+
+  # DI
+  get_it: ^7.7.0
+  injectable: ^2.4.4
+
+  # Routing
+  go_router: ^14.2.0
+
+  # Networking
+  dio: ^5.7.0
+
+  # Persistence
+  shared_preferences: ^2.3.2
+
+  # Code generation helpers
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # UI
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+  fl_chart: ^0.69.0
+  lottie: ^3.1.2
+  cupertino_icons: ^1.0.8
+
+  # Camera / Gallery
+  image_picker: ^1.1.2
+
+  # Internacionalização (DateFormat pt_BR)
+  intl: ^0.20.2
+
+  # IA — Gemini Vision
+  google_generative_ai: ^0.4.6
+
+  # Home Screen Widget
+  home_widget: ^0.6.0
+
+  # Internacionalização
+  easy_localization: ^3.0.7
+
+  # Functional programming
+  fpdart: ^1.1.0
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.12
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  injectable_generator: ^2.6.2
+  mockito: ^5.4.4
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.jpg"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo.jpg"
+  web:
+    generate: false
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/translations/

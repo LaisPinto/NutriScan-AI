@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "home": "Home",
+    "scanner": "Scanner",
+    "history": "History",
+    "profile": "Profile"
+  },
+  "common": {
+    "macro_protein_abbr": "P",
+    "macro_carbs_abbr": "C",
+    "macro_fat_abbr": "F"
+  },
+  "dashboard": {
+    "header": {
+      "greeting_morning": "Good morning",
+      "greeting_afternoon": "Good afternoon",
+      "greeting_evening": "Good evening",
+      "date_format": "EEEE, MMMM d"
+    },
+    "ring": {
+      "title": "Daily Goal",
+      "label_goal": "Goal",
+      "label_exceeded": "Exceeded",
+      "label_remaining": "Remaining",
+      "label_protein": "Protein",
+      "label_carb": "Carbohydrate",
+      "label_fat": "Fat"
+    },
+    "meals": {
+      "title": "Today's Meals"
+    },
+    "empty": {
+      "title": "No meals today",
+      "subtitle": "Use the scanner to identify\nyour foods with AI.",
+      "btn_scan": "Scan food"
+    }
+  },
+  "onboarding": {
+    "splash": {
+      "title": "NutriScan AI",
+      "subtitle": "Intelligent nutrition with AI"
+    },
+    "page": {
+      "error_goal": "Error calculating goal."
+    },
+    "common": {
+      "btn_continue": "Continue"
+    },
+    "welcome": {
+      "title": "Welcome to\nNutriScan AI",
+      "subtitle": "Scan your food with AI and\ntrack your nutrition intelligently.",
+      "chip_ai": "Advanced AI",
+      "chip_macros": "Macronutrients",
+      "chip_goal": "Custom goal",
+      "btn_start": "Get started"
+    },
+    "sex": {
+      "title": "What is your sex?",
+      "subtitle": "We use this information to calculate your basal metabolic rate.",
+      "male": "Male",
+      "female": "Female"
+    },
+    "age": {
+      "title": "How old are you?",
+      "subtitle": "Age directly influences your metabolism.",
+      "unit": "years"
+    },
+    "weight": {
+      "title": "What is your weight?",
+      "subtitle": "Your current weight in kilograms."
+    },
+    "height": {
+      "title": "What is your height?",
+      "subtitle": "Your height in centimeters."
+    },
+    "goal": {
+      "title": "What is your goal?",
+      "subtitle": "We customize your caloric goal based on this.",
+      "lose_weight_desc": "Reduce body fat",
+      "maintain_desc": "Maintain current weight",
+      "gain_muscle_desc": "Increase muscle mass"
+    },
+    "activity": {
+      "title": "Activity level",
+      "subtitle": "How many times a week do you exercise?",
+      "btn_calculate": "Calculate my goal",
+      "sedentary_desc": "Office work, almost no exercise",
+      "light_desc": "Light exercise 1–3x per week",
+      "moderate_desc": "Moderate exercise 3–5x per week",
+      "active_desc": "Intense exercise 6–7x per week",
+      "very_active_desc": "Athlete or heavy physical work"
+    },
+    "result": {
+      "title": "Your goal is ready!",
+      "subtitle": "Based on your profile, your daily\ncalorie goal is:",
+      "unit": "kcal / day",
+      "btn_dashboard": "Go to Dashboard"
+    }
+  },
+  "history": {
+    "page": {
+      "title": "History",
+      "filter_7days": "7 days",
+      "filter_30days": "30 days",
+      "filter_all": "All",
+      "empty_title": "No records found",
+      "empty_subtitle": "Start logging your meals\nto see the history here.",
+      "btn_scan": "Scan food",
+      "error": "Error loading history.",
+      "btn_retry": "Try again"
+    },
+    "card": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "meal_count": {
+        "one": "{} meal",
+        "other": "{} meals"
+      },
+      "date_format": "EEEE, MMM d",
+      "of_goal": "of {goal} kcal"
+    }
+  },
+  "profile": {
+    "page": {
+      "title": "My Profile",
+      "section_physical": "Physical Data",
+      "label_weight": "Weight",
+      "label_height": "Height",
+      "label_age": "Age",
+      "age_value": "{age} years",
+      "section_goal": "Goal & Activity",
+      "label_activity": "Activity level",
+      "label_goal": "Goal",
+      "section_appearance": "Appearance",
+      "label_theme": "Theme",
+      "section_account": "Account",
+      "btn_redo": "Redo initial questionnaire",
+      "dialog_title": "Redo questionnaire?",
+      "dialog_content": "Your profile data will be updated with the new information.",
+      "btn_cancel": "Cancel",
+      "btn_continue": "Continue",
+      "daily_goal_label": "Daily Caloric Goal",
+      "theme_light": "☀️ Light",
+      "theme_dark": "🌙 Dark",
+      "theme_auto": "🔄 Auto",
+      "not_found": "Profile not found.\nComplete the initial questionnaire.",
+      "btn_onboarding": "Go to Onboarding"
+    }
+  },
+  "enums": {
+    "sex": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "activity": {
+      "sedentary": "Sedentary",
+      "light": "Lightly active",
+      "moderate": "Moderately active",
+      "active": "Active",
+      "very_active": "Very active"
+    },
+    "goal": {
+      "lose_weight": "Lose weight",
+      "maintain": "Maintain weight",
+      "gain_muscle": "Gain muscle"
+    },
+    "meal_type": {
+      "breakfast": "Breakfast",
+      "lunch": "Lunch",
+      "dinner": "Dinner",
+      "snack": "Snack"
+    }
+  },
+  "scanner": {
+    "page": {
+      "title": "AI Scanner",
+      "meal_added_success": "Meal added successfully!",
+      "error_analyzing": "Error analyzing image."
+    },
+    "idle": {
+      "title": "Scan Food",
+      "subtitle": "Take a photo of the food and our AI\nwill identify the nutrients automatically.",
+      "btn_camera": "Use camera",
+      "btn_gallery": "Choose from gallery"
+    },
+    "loading": {
+      "title": "Analyzing with AI...",
+      "subtitle": "Identifying food and calculating\nnutritional values."
+    },
+    "result": {
+      "badge_identified": "Food identified!",
+      "per_portion": "{grams}g per serving",
+      "label_calories": "Calories",
+      "label_protein": "Protein",
+      "label_carbs": "Carbs",
+      "label_fat": "Fat",
+      "btn_add": "Add to meal",
+      "btn_rescan": "Scan again"
+    },
+    "add_meal": {
+      "title": "Add to meal",
+      "meal_type_label": "Meal type",
+      "portion_label": "Portion",
+      "btn_confirm": "Confirm — {meal}"
+    }
+  }
+}
